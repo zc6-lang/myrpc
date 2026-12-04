@@ -1,0 +1,7 @@
+# ninja log v7
+1	818	1796417114051369837	src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o	385f9b9fe4a99c7b
+2	1302	1796417114052034727	src/CMakeFiles/myrpc.dir/rpcprovider.cc.o	4e55b6377cb34cdb
+1306	1480	1796417115356080181	/home/luobin/myrpc/lib/libmyrpc.so	eb9dfcc327c20d2f
+2	2278	1796417114052374585	example/callee/CMakeFiles/provider.dir/userservice.cc.o	78b4d0c033abbca2
+823	2808	1796417114873089459	example/callee/CMakeFiles/provider.dir/__/user.pb.cc.o	7e7f4c7cfe924fe6
+2808	2914	1796417116857404463	/home/luobin/myrpc/bin/provider	f9a6d6bb69d15a4d

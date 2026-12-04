@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/luobin/myrpc/build/cmake_install.cmake",
+		"/home/luobin/myrpc/build/src/cmake_install.cmake",
+		"/home/luobin/myrpc/build/example/cmake_install.cmake",
+		"/home/luobin/myrpc/build/example/callee/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
