@@ -1,13 +1,25 @@
 [
 {
   "directory": "/home/luobin/myrpc/build",
-  "command": "/usr/bin/g++ -Dmyrpc_EXPORTS -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -fPIC -o src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o -c /home/luobin/myrpc/src/myrpcapplication.cc",
+  "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o -c /home/luobin/myrpc/src/myrpcapplication.cc",
   "file": "/home/luobin/myrpc/src/myrpcapplication.cc",
   "output": "/home/luobin/myrpc/build/src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o"
 },
 {
   "directory": "/home/luobin/myrpc/build",
-  "command": "/usr/bin/g++ -Dmyrpc_EXPORTS -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -fPIC -o src/CMakeFiles/myrpc.dir/rpcprovider.cc.o -c /home/luobin/myrpc/src/rpcprovider.cc",
+  "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o -c /home/luobin/myrpc/src/myrpcconfig.cc",
+  "file": "/home/luobin/myrpc/src/myrpcconfig.cc",
+  "output": "/home/luobin/myrpc/build/src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o"
+},
+{
+  "directory": "/home/luobin/myrpc/build",
+  "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o src/CMakeFiles/myrpc.dir/rpcheader.pb.cc.o -c /home/luobin/myrpc/src/rpcheader.pb.cc",
+  "file": "/home/luobin/myrpc/src/rpcheader.pb.cc",
+  "output": "/home/luobin/myrpc/build/src/CMakeFiles/myrpc.dir/rpcheader.pb.cc.o"
+},
+{
+  "directory": "/home/luobin/myrpc/build",
+  "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o src/CMakeFiles/myrpc.dir/rpcprovider.cc.o -c /home/luobin/myrpc/src/rpcprovider.cc",
   "file": "/home/luobin/myrpc/src/rpcprovider.cc",
   "output": "/home/luobin/myrpc/build/src/CMakeFiles/myrpc.dir/rpcprovider.cc.o"
 },
