@@ -7,6 +7,12 @@
 },
 {
   "directory": "/home/luobin/myrpc/build",
+  "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o src/CMakeFiles/myrpc.dir/myrpcchannel.cc.o -c /home/luobin/myrpc/src/myrpcchannel.cc",
+  "file": "/home/luobin/myrpc/src/myrpcchannel.cc",
+  "output": "/home/luobin/myrpc/build/src/CMakeFiles/myrpc.dir/myrpcchannel.cc.o"
+},
+{
+  "directory": "/home/luobin/myrpc/build",
   "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o -c /home/luobin/myrpc/src/myrpcconfig.cc",
   "file": "/home/luobin/myrpc/src/myrpcconfig.cc",
   "output": "/home/luobin/myrpc/build/src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o"
@@ -34,5 +40,17 @@
   "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o example/callee/CMakeFiles/provider.dir/__/user.pb.cc.o -c /home/luobin/myrpc/example/user.pb.cc",
   "file": "/home/luobin/myrpc/example/user.pb.cc",
   "output": "/home/luobin/myrpc/build/example/callee/CMakeFiles/provider.dir/__/user.pb.cc.o"
+},
+{
+  "directory": "/home/luobin/myrpc/build",
+  "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o example/caller/CMakeFiles/consumer.dir/calluserservice.cc.o -c /home/luobin/myrpc/example/caller/calluserservice.cc",
+  "file": "/home/luobin/myrpc/example/caller/calluserservice.cc",
+  "output": "/home/luobin/myrpc/build/example/caller/CMakeFiles/consumer.dir/calluserservice.cc.o"
+},
+{
+  "directory": "/home/luobin/myrpc/build",
+  "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o example/caller/CMakeFiles/consumer.dir/__/user.pb.cc.o -c /home/luobin/myrpc/example/user.pb.cc",
+  "file": "/home/luobin/myrpc/example/user.pb.cc",
+  "output": "/home/luobin/myrpc/build/example/caller/CMakeFiles/consumer.dir/__/user.pb.cc.o"
 }
 ]

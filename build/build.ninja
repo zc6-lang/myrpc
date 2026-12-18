@@ -86,6 +86,15 @@ build src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o: CXX_COMPILER__myrpc_unscan
   OBJECT_FILE_DIR = src/CMakeFiles/myrpc.dir
   TARGET_SUPPORT_DIR = src/CMakeFiles/myrpc.dir
 
+build src/CMakeFiles/myrpc.dir/myrpcchannel.cc.o: CXX_COMPILER__myrpc_unscanned_Debug /home/luobin/myrpc/src/myrpcchannel.cc || cmake_object_order_depends_target_myrpc
+  CONFIG = Debug
+  DEP_FILE = src/CMakeFiles/myrpc.dir/myrpcchannel.cc.o.d
+  FLAGS = -g
+  INCLUDES = -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example
+  OBJECT_DIR = src/CMakeFiles/myrpc.dir
+  OBJECT_FILE_DIR = src/CMakeFiles/myrpc.dir
+  TARGET_SUPPORT_DIR = src/CMakeFiles/myrpc.dir
+
 build src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o: CXX_COMPILER__myrpc_unscanned_Debug /home/luobin/myrpc/src/myrpcconfig.cc || cmake_object_order_depends_target_myrpc
   CONFIG = Debug
   DEP_FILE = src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o.d
@@ -121,7 +130,7 @@ build src/CMakeFiles/myrpc.dir/rpcprovider.cc.o: CXX_COMPILER__myrpc_unscanned_D
 #############################################
 # Link the static library /home/luobin/myrpc/lib/libmyrpc.a
 
-build /home/luobin/myrpc/lib/libmyrpc.a: CXX_STATIC_LIBRARY_LINKER__myrpc_Debug src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o src/CMakeFiles/myrpc.dir/rpcheader.pb.cc.o src/CMakeFiles/myrpc.dir/rpcprovider.cc.o
+build /home/luobin/myrpc/lib/libmyrpc.a: CXX_STATIC_LIBRARY_LINKER__myrpc_Debug src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o src/CMakeFiles/myrpc.dir/myrpcchannel.cc.o src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o src/CMakeFiles/myrpc.dir/rpcheader.pb.cc.o src/CMakeFiles/myrpc.dir/rpcprovider.cc.o
   CONFIG = Debug
   LANGUAGE_COMPILE_FLAGS = -g
   OBJECT_DIR = src/CMakeFiles/myrpc.dir
@@ -260,7 +269,86 @@ build example/callee/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
 build example/callee/rebuild_cache: phony example/callee/CMakeFiles/rebuild_cache.util
 
 # =============================================================================
+# Write statements declared in CMakeLists.txt:
+# /home/luobin/myrpc/example/CMakeLists.txt
+# =============================================================================
+
+# =============================================================================
+# Object build statements for EXECUTABLE target consumer
+
+
+#############################################
+# Order-only phony target for consumer
+
+build cmake_object_order_depends_target_consumer: phony || cmake_object_order_depends_target_myrpc
+
+build example/caller/CMakeFiles/consumer.dir/calluserservice.cc.o: CXX_COMPILER__consumer_unscanned_Debug /home/luobin/myrpc/example/caller/calluserservice.cc || cmake_object_order_depends_target_consumer
+  CONFIG = Debug
+  DEP_FILE = example/caller/CMakeFiles/consumer.dir/calluserservice.cc.o.d
+  FLAGS = -g
+  INCLUDES = -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example
+  OBJECT_DIR = example/caller/CMakeFiles/consumer.dir
+  OBJECT_FILE_DIR = example/caller/CMakeFiles/consumer.dir
+  TARGET_SUPPORT_DIR = example/caller/CMakeFiles/consumer.dir
+
+build example/caller/CMakeFiles/consumer.dir/__/user.pb.cc.o: CXX_COMPILER__consumer_unscanned_Debug /home/luobin/myrpc/example/user.pb.cc || cmake_object_order_depends_target_consumer
+  CONFIG = Debug
+  DEP_FILE = example/caller/CMakeFiles/consumer.dir/__/user.pb.cc.o.d
+  FLAGS = -g
+  INCLUDES = -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example
+  OBJECT_DIR = example/caller/CMakeFiles/consumer.dir
+  OBJECT_FILE_DIR = example/caller/CMakeFiles/consumer.dir/__
+  TARGET_SUPPORT_DIR = example/caller/CMakeFiles/consumer.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target consumer
+
+
+#############################################
+# Link the executable /home/luobin/myrpc/bin/consumer
+
+build /home/luobin/myrpc/bin/consumer: CXX_EXECUTABLE_LINKER__consumer_Debug example/caller/CMakeFiles/consumer.dir/calluserservice.cc.o example/caller/CMakeFiles/consumer.dir/__/user.pb.cc.o | /home/luobin/myrpc/lib/libmyrpc.a || /home/luobin/myrpc/lib/libmyrpc.a
+  CONFIG = Debug
+  DEP_FILE = example/caller/CMakeFiles/consumer.dir/link.d
+  FLAGS = -g
+  LINK_FLAGS = -Wl,--dependency-file=example/caller/CMakeFiles/consumer.dir/link.d
+  LINK_LIBRARIES = -Wl,-rpath,/home/luobin/myrpc/lib  /home/luobin/myrpc/lib/libmyrpc.a  -lprotobuf  -lmuduo_net  -lmuduo_base  -lpthread
+  LINK_PATH = -L/home/luobin/myrpc/lib
+  OBJECT_DIR = example/caller/CMakeFiles/consumer.dir
+  POST_BUILD = :
+  PRE_LINK = :
+  TARGET_FILE = /home/luobin/myrpc/bin/consumer
+  TARGET_PDB = consumer.dbg
+  TARGET_SUPPORT_DIR = example/caller/CMakeFiles/consumer.dir
+
+
+#############################################
+# Utility command for edit_cache
+
+build example/caller/CMakeFiles/edit_cache.util: CUSTOM_COMMAND
+  COMMAND = cd /home/luobin/myrpc/build/example/caller && /usr/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
+  DESC = No interactive CMake dialog available...
+  restat = 1
+
+build example/caller/edit_cache: phony example/caller/CMakeFiles/edit_cache.util
+
+
+#############################################
+# Utility command for rebuild_cache
+
+build example/caller/CMakeFiles/rebuild_cache.util: CUSTOM_COMMAND
+  COMMAND = cd /home/luobin/myrpc/build/example/caller && /usr/bin/cmake --regenerate-during-build -S/home/luobin/myrpc -B/home/luobin/myrpc/build
+  DESC = Running CMake to regenerate build system...
+  pool = console
+  restat = 1
+
+build example/caller/rebuild_cache: phony example/caller/CMakeFiles/rebuild_cache.util
+
+# =============================================================================
 # Target aliases.
+
+build consumer: phony /home/luobin/myrpc/bin/consumer
 
 build libmyrpc.a: phony /home/luobin/myrpc/lib/libmyrpc.a
 
@@ -283,7 +371,7 @@ build codegen: phony src/codegen example/codegen
 #############################################
 # Folder: /home/luobin/myrpc/build/example
 
-build example/codegen: phony example/callee/codegen
+build example/codegen: phony example/callee/codegen example/caller/codegen
 
 # =============================================================================
 
@@ -291,6 +379,13 @@ build example/codegen: phony example/callee/codegen
 # Folder: /home/luobin/myrpc/build/example/callee
 
 build example/callee/codegen: phony
+
+# =============================================================================
+
+#############################################
+# Folder: /home/luobin/myrpc/build/example/caller
+
+build example/caller/codegen: phony
 
 # =============================================================================
 
@@ -311,7 +406,7 @@ build all: phony src/all example/all
 #############################################
 # Folder: /home/luobin/myrpc/build/example
 
-build example/all: phony example/callee/all
+build example/all: phony example/callee/all example/caller/all
 
 # =============================================================================
 
@@ -319,6 +414,13 @@ build example/all: phony example/callee/all
 # Folder: /home/luobin/myrpc/build/example/callee
 
 build example/callee/all: phony /home/luobin/myrpc/bin/provider
+
+# =============================================================================
+
+#############################################
+# Folder: /home/luobin/myrpc/build/example/caller
+
+build example/caller/all: phony /home/luobin/myrpc/bin/consumer
 
 # =============================================================================
 
@@ -334,14 +436,14 @@ build src/all: phony /home/luobin/myrpc/lib/libmyrpc.a
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja /home/luobin/myrpc/build/cmake_install.cmake /home/luobin/myrpc/build/src/cmake_install.cmake /home/luobin/myrpc/build/example/cmake_install.cmake /home/luobin/myrpc/build/example/callee/cmake_install.cmake: RERUN_CMAKE | /home/luobin/myrpc/CMakeLists.txt /home/luobin/myrpc/example/CMakeLists.txt /home/luobin/myrpc/example/callee/CMakeLists.txt /home/luobin/myrpc/src/CMakeLists.txt /usr/share/cmake-4.2/Modules/CMakeCInformation.cmake /usr/share/cmake-4.2/Modules/CMakeCXXInformation.cmake /usr/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-4.2/Modules/CMakeGenericSystem.cmake /usr/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-4.2/Modules/Compiler/GNU-C.cmake /usr/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Compiler/GNU.cmake /usr/share/cmake-4.2/Modules/Internal/CMakeCLinkerInformation.cmake /usr/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake /usr/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake /usr/share/cmake-4.2/Modules/Linker/GNU-C.cmake /usr/share/cmake-4.2/Modules/Linker/GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Linker/GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU-C.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-GNU-C.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake-4.2/Modules/Platform/Linux.cmake /usr/share/cmake-4.2/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/4.2.3/CMakeCCompiler.cmake CMakeFiles/4.2.3/CMakeCXXCompiler.cmake CMakeFiles/4.2.3/CMakeSystem.cmake
+build build.ninja /home/luobin/myrpc/build/cmake_install.cmake /home/luobin/myrpc/build/src/cmake_install.cmake /home/luobin/myrpc/build/example/cmake_install.cmake /home/luobin/myrpc/build/example/callee/cmake_install.cmake /home/luobin/myrpc/build/example/caller/cmake_install.cmake: RERUN_CMAKE | /home/luobin/myrpc/CMakeLists.txt /home/luobin/myrpc/example/CMakeLists.txt /home/luobin/myrpc/example/callee/CMakeLists.txt /home/luobin/myrpc/example/caller/CMakeLists.txt /home/luobin/myrpc/src/CMakeLists.txt /usr/share/cmake-4.2/Modules/CMakeCInformation.cmake /usr/share/cmake-4.2/Modules/CMakeCXXInformation.cmake /usr/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-4.2/Modules/CMakeGenericSystem.cmake /usr/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-4.2/Modules/Compiler/GNU-C.cmake /usr/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Compiler/GNU.cmake /usr/share/cmake-4.2/Modules/Internal/CMakeCLinkerInformation.cmake /usr/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake /usr/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake /usr/share/cmake-4.2/Modules/Linker/GNU-C.cmake /usr/share/cmake-4.2/Modules/Linker/GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Linker/GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU-C.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-GNU-C.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake-4.2/Modules/Platform/Linux.cmake /usr/share/cmake-4.2/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/4.2.3/CMakeCCompiler.cmake CMakeFiles/4.2.3/CMakeCXXCompiler.cmake CMakeFiles/4.2.3/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build /home/luobin/myrpc/CMakeLists.txt /home/luobin/myrpc/example/CMakeLists.txt /home/luobin/myrpc/example/callee/CMakeLists.txt /home/luobin/myrpc/src/CMakeLists.txt /usr/share/cmake-4.2/Modules/CMakeCInformation.cmake /usr/share/cmake-4.2/Modules/CMakeCXXInformation.cmake /usr/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-4.2/Modules/CMakeGenericSystem.cmake /usr/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-4.2/Modules/Compiler/GNU-C.cmake /usr/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Compiler/GNU.cmake /usr/share/cmake-4.2/Modules/Internal/CMakeCLinkerInformation.cmake /usr/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake /usr/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake /usr/share/cmake-4.2/Modules/Linker/GNU-C.cmake /usr/share/cmake-4.2/Modules/Linker/GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Linker/GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU-C.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-GNU-C.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake-4.2/Modules/Platform/Linux.cmake /usr/share/cmake-4.2/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/4.2.3/CMakeCCompiler.cmake CMakeFiles/4.2.3/CMakeCXXCompiler.cmake CMakeFiles/4.2.3/CMakeSystem.cmake: phony
+build /home/luobin/myrpc/CMakeLists.txt /home/luobin/myrpc/example/CMakeLists.txt /home/luobin/myrpc/example/callee/CMakeLists.txt /home/luobin/myrpc/example/caller/CMakeLists.txt /home/luobin/myrpc/src/CMakeLists.txt /usr/share/cmake-4.2/Modules/CMakeCInformation.cmake /usr/share/cmake-4.2/Modules/CMakeCXXInformation.cmake /usr/share/cmake-4.2/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-4.2/Modules/CMakeGenericSystem.cmake /usr/share/cmake-4.2/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-4.2/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-4.2/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-4.2/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-4.2/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-4.2/Modules/Compiler/GNU-C.cmake /usr/share/cmake-4.2/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Compiler/GNU.cmake /usr/share/cmake-4.2/Modules/Internal/CMakeCLinkerInformation.cmake /usr/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake /usr/share/cmake-4.2/Modules/Internal/CMakeCommonLinkerInformation.cmake /usr/share/cmake-4.2/Modules/Linker/GNU-C.cmake /usr/share/cmake-4.2/Modules/Linker/GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Linker/GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU-C.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Platform/Linker/Linux-GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-GNU-C.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-GNU.cmake /usr/share/cmake-4.2/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake-4.2/Modules/Platform/Linux.cmake /usr/share/cmake-4.2/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/4.2.3/CMakeCCompiler.cmake CMakeFiles/4.2.3/CMakeCXXCompiler.cmake CMakeFiles/4.2.3/CMakeSystem.cmake: phony
 
 
 #############################################

@@ -152,7 +152,18 @@ void RpcProvider::OnMessage(const muduo::net::TcpConnectionPtr& conn,
 } 
 
 //Closure的回调操作，用于序列化rpc的响应和网络发送
-void RpcProvider::SendRpcResponse(const muduo::net::TcpConnectionPtr&,google::protobuf::Message *response)
+void RpcProvider::SendRpcResponse(const muduo::net::TcpConnectionPtr& conn,google::protobuf::Message *response)
 {
-
+    std::string response_str;
+    if(response->SerializeToString(&response_str))
+    {
+        //序列化成功,通过网络把rpc方法执行的结果通过网络发送给调用方
+        conn->send(response_str);
+       
+    }
+    else
+    {
+        std::cout<<"serialize response_str error!"<<std::endl;
+    }
+    conn->shutdown();//模拟http的短链接服务，由rpcprovider主动断开连接
 }
