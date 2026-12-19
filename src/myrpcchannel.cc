@@ -8,6 +8,7 @@
 #include <arpa/inet.h>
 #include <unistd.h>
 #include <netinet/in.h>
+#include "myrpccontroller.h"
 
 void MyrpcChannel::CallMethod(const google::protobuf::MethodDescriptor* method,
                     google::protobuf::RpcController* controller,
@@ -15,6 +16,8 @@ void MyrpcChannel::CallMethod(const google::protobuf::MethodDescriptor* method,
                     google::protobuf::Message* response,
                     google::protobuf::Closure* done) 
 {
+    
+
     const google::protobuf::ServiceDescriptor * sd=method->service();
     std::string service_name=sd->name();
     std::string method_name=method->name();
@@ -29,6 +32,7 @@ void MyrpcChannel::CallMethod(const google::protobuf::MethodDescriptor* method,
     else
     {
         std::cout<<"serialize request error!"<<std::endl;
+        controller->SetFailed("serialize request error!");
         return ;
     }
 
@@ -47,6 +51,7 @@ void MyrpcChannel::CallMethod(const google::protobuf::MethodDescriptor* method,
     else
     {
         std::cout<<"serialize rpcheader error!"<<std::endl;
+        controller->SetFailed("erialize rpcheader error!");
         return ;
     }
 
@@ -69,7 +74,10 @@ void MyrpcChannel::CallMethod(const google::protobuf::MethodDescriptor* method,
     if(clientfd==-1)
     {
         std::cout<<"create socket error! errno:"<<errno<<std::endl;
-        exit(EXIT_FAILURE);
+        char errtxt[512]={0};
+        sprintf(errtxt,"create socket error! errno:%d",errno);
+        controller->SetFailed(std::string(errtxt));
+        return ;
     }
 
     std::string ip=MyrpcApplication::GetInstance().GetConfig().Load("rpcserverip");
@@ -86,6 +94,9 @@ void MyrpcChannel::CallMethod(const google::protobuf::MethodDescriptor* method,
     {
         std::cout<<"connect error! errno:"<<errno<<std::endl;
         close(clientfd);
+        char errtxt[512]={0};
+        sprintf(errtxt,"connect errno:%d",errno);
+        controller->SetFailed(std::string(errtxt));
         exit(EXIT_FAILURE);
     }
 

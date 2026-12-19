@@ -2,6 +2,7 @@
 #include "myrpcapplication.h"
 #include "myrpcchannel.h"
 #include "user.pb.h"
+#include "myrpccontroller.h"
 
 int main(int argc,char **argv)
 {
@@ -15,18 +16,30 @@ int main(int argc,char **argv)
     request.set_pwd("123456");
     //rpc方法的响应
     fixbug::LoginResponse response;
-    //发起rpc方法的调用，同步的rpc调用过程 MyrpcChannel::callmethod
-    stub.Login(nullptr,&request,&response,nullptr);
 
-    //调用完成,阻塞等待
-    if(response.result().errcode()==0)
+    MyrpcController controller;//为了获取rpc方法在调用过程中的请求信息
+
+    //发起rpc方法的调用，同步的rpc调用过程 MyrpcChannel::callmethod
+    stub.Login(&controller,&request,&response,nullptr);
+
+    if(controller.Failed())//如果rpc方法调用失败了
     {
-        std::cout<<"rpc login response success:"<<response.sucess()<<std::endl;
+        std::cout<<controller.ErrorText()<<std::endl;
     }
     else
     {
-        std::cout<<"rpc login response error:"<<response.result().errmsg()<<std::endl;
+            //调用完成,阻塞等待
+        if(response.result().errcode()==0)
+        {
+            std::cout<<"rpc login response success:"<<response.sucess()<<std::endl;
+        }
+        else
+        {
+            std::cout<<"rpc login response error:"<<response.result().errmsg()<<std::endl;
+        }
     }
+
+    
     
     return 0;
 }

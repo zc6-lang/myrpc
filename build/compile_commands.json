@@ -1,6 +1,12 @@
 [
 {
   "directory": "/home/luobin/myrpc/build",
+  "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o src/CMakeFiles/myrpc.dir/logger.cc.o -c /home/luobin/myrpc/src/logger.cc",
+  "file": "/home/luobin/myrpc/src/logger.cc",
+  "output": "/home/luobin/myrpc/build/src/CMakeFiles/myrpc.dir/logger.cc.o"
+},
+{
+  "directory": "/home/luobin/myrpc/build",
   "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o -c /home/luobin/myrpc/src/myrpcapplication.cc",
   "file": "/home/luobin/myrpc/src/myrpcapplication.cc",
   "output": "/home/luobin/myrpc/build/src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o"
@@ -16,6 +22,12 @@
   "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o -c /home/luobin/myrpc/src/myrpcconfig.cc",
   "file": "/home/luobin/myrpc/src/myrpcconfig.cc",
   "output": "/home/luobin/myrpc/build/src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o"
+},
+{
+  "directory": "/home/luobin/myrpc/build",
+  "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o src/CMakeFiles/myrpc.dir/myrpccontroller.cc.o -c /home/luobin/myrpc/src/myrpccontroller.cc",
+  "file": "/home/luobin/myrpc/src/myrpccontroller.cc",
+  "output": "/home/luobin/myrpc/build/src/CMakeFiles/myrpc.dir/myrpccontroller.cc.o"
 },
 {
   "directory": "/home/luobin/myrpc/build",

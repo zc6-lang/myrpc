@@ -1,13 +1,15 @@
 # ninja log v7
-1	758	1797428316429201923	src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o	eca21803c0286d95
-2	1036	1797428316431206704	src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o	1dca15d9ac11ba18
-2	1952	1797428316430201935	src/CMakeFiles/myrpc.dir/myrpcchannel.cc.o	676f182e628e4a49
-758	2662	1797428317187279369	src/CMakeFiles/myrpc.dir/rpcheader.pb.cc.o	11c6328271a1bedf
-1037	3919	1797428317465214131	src/CMakeFiles/myrpc.dir/rpcprovider.cc.o	8eaacbdceb0f40c0
-3922	4024	1797428320350783792	/home/luobin/myrpc/lib/libmyrpc.a	86a269d0e981a03f
-1953	4402	1797428318381224925	example/callee/CMakeFiles/provider.dir/userservice.cc.o	78b4d0c033abbca2
-2662	4994	1797428319090233279	example/callee/CMakeFiles/provider.dir/__/user.pb.cc.o	7e7f4c7cfe924fe6
-4995	5230	1797428321423260770	/home/luobin/myrpc/bin/provider	5d2d328658f4ae96
-4024	5793	1797428320452249328	example/caller/CMakeFiles/consumer.dir/calluserservice.cc.o	3415932954409c50
-4402	6149	1797428320830253782	example/caller/CMakeFiles/consumer.dir/__/user.pb.cc.o	2b3962798821cf27
-6150	6282	1797428322578274380	/home/luobin/myrpc/bin/consumer	ae0a4d16a6383bb4
+3	1012	1797688151579422407	src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o	eca21803c0286d95
+1	1114	1797688151577422382	src/CMakeFiles/myrpc.dir/logger.cc.o	7ac84bb5d249af7a
+1013	2550	1797688152590357213	src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o	1dca15d9ac11ba18
+3	2667	1797688151580674051	src/CMakeFiles/myrpc.dir/myrpcchannel.cc.o	676f182e628e4a49
+1115	2814	1797688152692684272	src/CMakeFiles/myrpc.dir/myrpccontroller.cc.o	a29b2010723f08be
+2550	6758	1797688154126454229	src/CMakeFiles/myrpc.dir/rpcheader.pb.cc.o	11c6328271a1bedf
+2814	7524	1797688154390457527	example/callee/CMakeFiles/provider.dir/userservice.cc.o	78b4d0c033abbca2
+2668	8976	1797688154245698884	src/CMakeFiles/myrpc.dir/rpcprovider.cc.o	8eaacbdceb0f40c0
+8977	9142	1797688160553534527	/home/luobin/myrpc/lib/libmyrpc.a	15d5d671de19b21f
+6758	9615	1797688158334506803	example/callee/CMakeFiles/provider.dir/__/user.pb.cc.o	7e7f4c7cfe924fe6
+7524	9753	1797688159100516373	example/caller/CMakeFiles/consumer.dir/calluserservice.cc.o	3415932954409c50
+9616	9933	1797688161192542511	/home/luobin/myrpc/bin/provider	5d2d328658f4ae96
+9143	10877	1797688160719536601	example/caller/CMakeFiles/consumer.dir/__/user.pb.cc.o	2b3962798821cf27
+10877	11023	1797688162453558265	/home/luobin/myrpc/bin/consumer	ae0a4d16a6383bb4
