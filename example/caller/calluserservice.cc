@@ -3,9 +3,11 @@
 #include "myrpcchannel.h"
 #include "user.pb.h"
 #include "myrpccontroller.h"
+#include "logger.h"
 
 int main(int argc,char **argv)
 {
+    LOG_INFO("first log test!");
     MyrpcApplication::Init(argc,argv);
 
     //调用远程发布的rpc请求方法Login

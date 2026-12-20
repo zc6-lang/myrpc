@@ -32,8 +32,9 @@ Logger::Logger()
             char time_buf[128]={0};
             sprintf(time_buf,"%d:%d:%d =>",nowtm->tm_hour,nowtm->tm_min,nowtm->tm_sec);
 
-            std::string msg=m_lockque.Pop();
+            std::string msg=m_lockque.Pop();//如果日志队列为空，当前写日志线程就会阻塞到这里
             msg.insert(0,time_buf);
+            msg+="\n";
 
             fputs(msg.c_str(),pf);//写入文件
             fclose(pf);

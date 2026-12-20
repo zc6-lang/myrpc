@@ -1,6 +1,12 @@
 [
 {
   "directory": "/home/luobin/myrpc/build",
+  "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o src/CMakeFiles/myrpc.dir/lockqueue.cc.o -c /home/luobin/myrpc/src/lockqueue.cc",
+  "file": "/home/luobin/myrpc/src/lockqueue.cc",
+  "output": "/home/luobin/myrpc/build/src/CMakeFiles/myrpc.dir/lockqueue.cc.o"
+},
+{
+  "directory": "/home/luobin/myrpc/build",
   "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o src/CMakeFiles/myrpc.dir/logger.cc.o -c /home/luobin/myrpc/src/logger.cc",
   "file": "/home/luobin/myrpc/src/logger.cc",
   "output": "/home/luobin/myrpc/build/src/CMakeFiles/myrpc.dir/logger.cc.o"

@@ -77,6 +77,17 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 build cmake_object_order_depends_target_myrpc: phony || .
 
+build src/CMakeFiles/myrpc.dir/lockqueue.cc.o: CXX_COMPILER__myrpc_unscanned_Debug /home/luobin/myrpc/src/lockqueue.cc || cmake_object_order_depends_target_myrpc
+  CONFIG = Debug
+  DEP_FILE = src/CMakeFiles/myrpc.dir/lockqueue.cc.o.d
+  FLAGS = -g
+  INCLUDES = -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example
+  OBJECT_DIR = src/CMakeFiles/myrpc.dir
+  OBJECT_FILE_DIR = src/CMakeFiles/myrpc.dir
+  TARGET_COMPILE_PDB = src/CMakeFiles/myrpc.dir/myrpc.pdb
+  TARGET_PDB = /home/luobin/myrpc/lib/libmyrpc.pdb
+  TARGET_SUPPORT_DIR = src/CMakeFiles/myrpc.dir
+
 build src/CMakeFiles/myrpc.dir/logger.cc.o: CXX_COMPILER__myrpc_unscanned_Debug /home/luobin/myrpc/src/logger.cc || cmake_object_order_depends_target_myrpc
   CONFIG = Debug
   DEP_FILE = src/CMakeFiles/myrpc.dir/logger.cc.o.d
@@ -162,7 +173,7 @@ build src/CMakeFiles/myrpc.dir/rpcprovider.cc.o: CXX_COMPILER__myrpc_unscanned_D
 #############################################
 # Link the static library /home/luobin/myrpc/lib/libmyrpc.a
 
-build /home/luobin/myrpc/lib/libmyrpc.a: CXX_STATIC_LIBRARY_LINKER__myrpc_Debug src/CMakeFiles/myrpc.dir/logger.cc.o src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o src/CMakeFiles/myrpc.dir/myrpcchannel.cc.o src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o src/CMakeFiles/myrpc.dir/myrpccontroller.cc.o src/CMakeFiles/myrpc.dir/rpcheader.pb.cc.o src/CMakeFiles/myrpc.dir/rpcprovider.cc.o
+build /home/luobin/myrpc/lib/libmyrpc.a: CXX_STATIC_LIBRARY_LINKER__myrpc_Debug src/CMakeFiles/myrpc.dir/lockqueue.cc.o src/CMakeFiles/myrpc.dir/logger.cc.o src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o src/CMakeFiles/myrpc.dir/myrpcchannel.cc.o src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o src/CMakeFiles/myrpc.dir/myrpccontroller.cc.o src/CMakeFiles/myrpc.dir/rpcheader.pb.cc.o src/CMakeFiles/myrpc.dir/rpcprovider.cc.o
   CONFIG = Debug
   LANGUAGE_COMPILE_FLAGS = -g
   OBJECT_DIR = src/CMakeFiles/myrpc.dir

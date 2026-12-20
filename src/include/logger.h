@@ -41,6 +41,7 @@ private:
         logger.Log(c);\
     }while(0);
 
+    
 #define LOG_ERROR(logmsgformat, ...) \
     do \
     {  \

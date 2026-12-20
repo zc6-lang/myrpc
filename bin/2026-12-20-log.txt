@@ -1,0 +1,2 @@
+20:46:35 =>first log test!
+20:48:30 =>first log test!
