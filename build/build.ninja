@@ -165,6 +165,17 @@ build src/CMakeFiles/myrpc.dir/rpcprovider.cc.o: CXX_COMPILER__myrpc_unscanned_D
   TARGET_PDB = /home/luobin/myrpc/lib/libmyrpc.pdb
   TARGET_SUPPORT_DIR = src/CMakeFiles/myrpc.dir
 
+build src/CMakeFiles/myrpc.dir/zookeeperutil.cc.o: CXX_COMPILER__myrpc_unscanned_Debug /home/luobin/myrpc/src/zookeeperutil.cc || cmake_object_order_depends_target_myrpc
+  CONFIG = Debug
+  DEP_FILE = src/CMakeFiles/myrpc.dir/zookeeperutil.cc.o.d
+  FLAGS = -g
+  INCLUDES = -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example
+  OBJECT_DIR = src/CMakeFiles/myrpc.dir
+  OBJECT_FILE_DIR = src/CMakeFiles/myrpc.dir
+  TARGET_COMPILE_PDB = src/CMakeFiles/myrpc.dir/myrpc.pdb
+  TARGET_PDB = /home/luobin/myrpc/lib/libmyrpc.pdb
+  TARGET_SUPPORT_DIR = src/CMakeFiles/myrpc.dir
+
 
 # =============================================================================
 # Link build statements for STATIC_LIBRARY target myrpc
@@ -173,7 +184,7 @@ build src/CMakeFiles/myrpc.dir/rpcprovider.cc.o: CXX_COMPILER__myrpc_unscanned_D
 #############################################
 # Link the static library /home/luobin/myrpc/lib/libmyrpc.a
 
-build /home/luobin/myrpc/lib/libmyrpc.a: CXX_STATIC_LIBRARY_LINKER__myrpc_Debug src/CMakeFiles/myrpc.dir/lockqueue.cc.o src/CMakeFiles/myrpc.dir/logger.cc.o src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o src/CMakeFiles/myrpc.dir/myrpcchannel.cc.o src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o src/CMakeFiles/myrpc.dir/myrpccontroller.cc.o src/CMakeFiles/myrpc.dir/rpcheader.pb.cc.o src/CMakeFiles/myrpc.dir/rpcprovider.cc.o
+build /home/luobin/myrpc/lib/libmyrpc.a: CXX_STATIC_LIBRARY_LINKER__myrpc_Debug src/CMakeFiles/myrpc.dir/lockqueue.cc.o src/CMakeFiles/myrpc.dir/logger.cc.o src/CMakeFiles/myrpc.dir/myrpcapplication.cc.o src/CMakeFiles/myrpc.dir/myrpcchannel.cc.o src/CMakeFiles/myrpc.dir/myrpcconfig.cc.o src/CMakeFiles/myrpc.dir/myrpccontroller.cc.o src/CMakeFiles/myrpc.dir/rpcheader.pb.cc.o src/CMakeFiles/myrpc.dir/rpcprovider.cc.o src/CMakeFiles/myrpc.dir/zookeeperutil.cc.o
   CONFIG = Debug
   LANGUAGE_COMPILE_FLAGS = -g
   OBJECT_DIR = src/CMakeFiles/myrpc.dir
@@ -284,7 +295,7 @@ build /home/luobin/myrpc/bin/provider: CXX_EXECUTABLE_LINKER__provider_Debug exa
   DEP_FILE = example/callee/CMakeFiles/provider.dir/link.d
   FLAGS = -g
   LINK_FLAGS = -Wl,--dependency-file=example/callee/CMakeFiles/provider.dir/link.d
-  LINK_LIBRARIES = -Wl,-rpath,/home/luobin/myrpc/lib  /home/luobin/myrpc/lib/libmyrpc.a  -lprotobuf  -lmuduo_net  -lmuduo_base  -lpthread
+  LINK_LIBRARIES = -Wl,-rpath,/home/luobin/myrpc/lib  /home/luobin/myrpc/lib/libmyrpc.a  -lprotobuf  -lmuduo_net  -lmuduo_base  -lpthread  -lzookeeper_mt
   LINK_PATH = -L/home/luobin/myrpc/lib
   OBJECT_DIR = example/callee/CMakeFiles/provider.dir
   POST_BUILD = :
@@ -366,7 +377,7 @@ build /home/luobin/myrpc/bin/consumer: CXX_EXECUTABLE_LINKER__consumer_Debug exa
   DEP_FILE = example/caller/CMakeFiles/consumer.dir/link.d
   FLAGS = -g
   LINK_FLAGS = -Wl,--dependency-file=example/caller/CMakeFiles/consumer.dir/link.d
-  LINK_LIBRARIES = -Wl,-rpath,/home/luobin/myrpc/lib  /home/luobin/myrpc/lib/libmyrpc.a  -lprotobuf  -lmuduo_net  -lmuduo_base  -lpthread
+  LINK_LIBRARIES = -Wl,-rpath,/home/luobin/myrpc/lib  /home/luobin/myrpc/lib/libmyrpc.a  -lprotobuf  -lmuduo_net  -lmuduo_base  -lpthread  -lzookeeper_mt
   LINK_PATH = -L/home/luobin/myrpc/lib
   OBJECT_DIR = example/caller/CMakeFiles/consumer.dir
   POST_BUILD = :

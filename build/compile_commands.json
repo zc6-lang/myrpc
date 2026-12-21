@@ -49,6 +49,12 @@
 },
 {
   "directory": "/home/luobin/myrpc/build",
+  "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o src/CMakeFiles/myrpc.dir/zookeeperutil.cc.o -c /home/luobin/myrpc/src/zookeeperutil.cc",
+  "file": "/home/luobin/myrpc/src/zookeeperutil.cc",
+  "output": "/home/luobin/myrpc/build/src/CMakeFiles/myrpc.dir/zookeeperutil.cc.o"
+},
+{
+  "directory": "/home/luobin/myrpc/build",
   "command": "/usr/bin/g++ -I/home/luobin/myrpc/src/include -I/home/luobin/myrpc/example -g -o example/callee/CMakeFiles/provider.dir/userservice.cc.o -c /home/luobin/myrpc/example/callee/userservice.cc",
   "file": "/home/luobin/myrpc/example/callee/userservice.cc",
   "output": "/home/luobin/myrpc/build/example/callee/CMakeFiles/provider.dir/userservice.cc.o"

@@ -159,6 +159,11 @@
 				"backtrace" : 6,
 				"fragment" : "-lpthread",
 				"role" : "libraries"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "-lzookeeper_mt",
+				"role" : "libraries"
 			}
 		],
 		"language" : "CXX"
