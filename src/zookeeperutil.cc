@@ -63,7 +63,7 @@ void ZkClient::Create(const char *path,const char *data,int datalen,int state)
     {
         //创建指定path的znode节点
         flag=zoo_create(m_zhandle,path,data,datalen,&ZOO_OPEN_ACL_UNSAFE,state,path_buffer,bufferlen);
-        if(flag=ZOK)
+        if(flag==ZOK)
         {
             std::cout<<"znode create success... path:"<<path<<std::endl;
         }
